@@ -90,13 +90,13 @@ categories:
   - type: version-resolver
     semver-increment: patch
 
-change-template: '- $TITLE by @$AUTHOR in #$NUMBER'
+change-template: '- $CHANGE_TITLE by @$CHANGE_AUTHOR in $CHANGE_REFERENCE'
 
 template: |
   <!-- Optional: add a release summary here -->
   $CHANGES
 
-  **Full Changelog**: https://github.com/$OWNER/$REPOSITORY/compare/$PREVIOUS_TAG...v$RESOLVED_VERSION
+  **Full Changelog**: https://github.com/$OWNER/$REPOSITORY/compare/$PREVIOUS_TAG...$RESOLVED_TAG
 
 autolabeler:
   - label: 'documentation'
